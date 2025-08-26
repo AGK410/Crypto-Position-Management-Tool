@@ -1,0 +1,5 @@
+{
+  "name": "Crypto Position Management Tool",
+  "description": "A smart tool for crypto traders to calculate Stop Loss (SL) and multiple Take Profit (TP) levels based on technical analysis principles, helping with risk management and trade planning.",
+  "requestFramePermissions": []
+}
